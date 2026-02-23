@@ -1,0 +1,7 @@
+# Core dependencies (required)
+pymupdf>=1.23.0       # PDF text extraction, rendering, widget/annotation inspection
+pillow>=10.0.0        # Image loading and conversion
+pytesseract>=0.3.10   # OCR for image files and scanned PDFs (requires Tesseract binary)
+
+# Optional — install for pixel-level colour deviation analysis in images
+numpy>=1.24.0

@@ -1,0 +1,41 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Python packaging / distribution artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+.eggs/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.suo
+*.user
+*.sln.docstates
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated output files
+results.csv
+signature_report.csv
+*.log
+error.txt
+output.txt
+
+# Claude Code internal directory
+.claude/
